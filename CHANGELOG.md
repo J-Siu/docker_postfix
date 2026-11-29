@@ -75,3 +75,5 @@
   - Auto update to 3.11.6-r0
 - 3.11.7-r0
   - Auto update to 3.11.7-r0
+- 3.11.8-r0
+  - Auto update to 3.11.8-r0
